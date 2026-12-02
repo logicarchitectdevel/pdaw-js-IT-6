@@ -44,7 +44,7 @@ calculateButton.addEventListener("click", function () {
 
     const total = quantity * price;
 
-    resultTotal.textContent = "Costul coșului: " + total.toFixed(2) + " lei";
+    resultTotal.textContent = "Coșul costă " + total + " lei";
 
     if (total < 100) {
         deliveryVerdict.textContent = "Livrare: 30 lei";
