@@ -1,1 +1,43 @@
 
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferma Livada Verde</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>🍎 Ferma Livada Verde</h1>
+        <p>Calculator pentru coșul de mere</p>
+
+        <label for="quantity">Cantitatea, kg</label>
+        <input type="text" id="quantity" placeholder="Introdu cantitatea">
+
+        <p id="quantity-error" class="error">
+            Între 1 și 100 kg
+        </p>
+
+        <label for="price">Prețul pe kg, lei</label>
+        <input type="text" id="price" placeholder="Introdu prețul">
+
+        <p id="price-error" class="error">
+            Prețul e între 5 și 100 lei
+        </p>
+
+        <button id="calculate-btn">Calculează</button>
+        <button id="clear-btn">Șterge</button>
+
+        <div id="result-box">
+            <h2 id="result-total"></h2>
+            <p id="delivery-verdict"></p>
+        </div>
+
+    </div>
+
+</body>
+</html>
